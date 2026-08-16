@@ -1,0 +1,644 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Craftedge Technical Service LLC - Complete Technical Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-fixed-variant": "#3f4753",
+                        "surface-bright": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface": "#f8f9fa",
+                        "secondary-fixed": "#dae3f1",
+                        "tertiary-fixed": "#dfe3e9",
+                        "secondary": "#565f6b",
+                        "secondary-container": "#d7e0ee",
+                        "on-primary-container": "#8392bc",
+                        "on-primary-fixed-variant": "#37466b",
+                        "on-surface-variant": "#45464e",
+                        "on-surface": "#191c1d",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#dae2ff",
+                        "tertiary-fixed-dim": "#c3c7cd",
+                        "on-primary": "#ffffff",
+                        "on-background": "#191c1d",
+                        "surface-dim": "#d9dadb",
+                        "primary-fixed-dim": "#b7c6f2",
+                        "surface-container-low": "#f3f4f5",
+                        "on-secondary-container": "#5a636f",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed": "#171c20",
+                        "background": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#131c26",
+                        "on-tertiary-fixed-variant": "#43474c",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary": "#041539",
+                        "outline": "#75777f",
+                        "on-primary-fixed": "#091a3d",
+                        "surface-tint": "#4f5d85",
+                        "secondary-fixed-dim": "#bec7d5",
+                        "tertiary-container": "#272c31",
+                        "inverse-primary": "#b7c6f2",
+                        "inverse-surface": "#2e3132",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#edeeef",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary": "#13171c",
+                        "outline-variant": "#c5c6cf",
+                        "primary-container": "#1b2a4e",
+                        "on-tertiary-container": "#8f9399",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e1e3e4"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "base": "8px",
+                        "section-padding": "80px"
+                    },
+                    fontFamily: {
+                        "label-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "headline-display": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-display": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 transition-all duration-300 bg-transparent text-white border-b border-transparent" id="navbar">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<!-- Brand Logo -->
+<a class="flex items-center gap-2 group" href="#">
+<img alt="Craftedge Logo" class="h-14 w-14 object-contain rounded-DEFAULT border border-outline-variant group-hover:border-primary-container transition-colors bg-white/10 backdrop-blur-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpAqQQTMSl9vSynrmOh1e5q8OIJI_485XXwpE2NVEEaun7u0TTTyK7SWn0nh-jOc36N7-_irj9FCdwMqRgNfEz27437MbPICSlt_mbExnQY7RumJzTgYOvCTzl55wYh4Im7rummUJBShwyb_E0f8ICiY13oExMgAXQGowpsBkwp7jj_CO232nXk_ikEsGd6WWy6rhZS9WQQrHSGvQ3JyWes5Z6Yedqw_f3_el7MkTGYRQwNZE6Q5yNmzAZFL8fohaD8Q">
+
+</a>
+<!-- Navigation Links (Desktop) -->
+<ul class="hidden md:flex gap-8 items-center">
+<li class=""><a class="font-label-md font-bold border-b-2 border-primary-container text-primary-container pb-1 nav-text text-inherit text-lg" href="#">Home</a></li>
+<li class=""><a class="font-label-md hover:text-primary-container transition-colors duration-200 nav-text text-inherit/80 hover:text-inherit text-lg" href="#services">Services</a></li>
+<li class=""><a class="font-label-md hover:text-primary-container transition-colors duration-200 nav-text text-inherit/80 hover:text-inherit text-lg" href="#about">About Us</a></li>
+<li class=""><a class="font-label-md hover:text-primary-container transition-colors duration-200 nav-text text-inherit/80 hover:text-inherit text-lg" href="#projects">Projects</a></li>
+</ul>
+<!-- Trailing Action -->
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-white px-6 py-2.5 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 scale-95 active:scale-90 transition-all shadow-sm" href="#contact">
+                    Get a Quote
+                </a>
+<button class="md:hidden p-2 focus:outline-none nav-text text-inherit">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section Carousel -->
+<header class="relative h-screen min-h-[600px] w-full overflow-hidden bg-tertiary">
+<div class="relative w-full h-full" id="hero-carousel">
+<!-- Slide 1 -->
+<div class="absolute inset-0 transition-opacity duration-1000 carousel-slide opacity-100 z-10" data-slide="0">
+<img alt="HVAC System" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsFpLF7n84-LxNrTmsHtc-A9qa_tIR6vXHA9974abHIwF5m12gs05ogpF1BaxELYnCEweJLUWTgBt3jswzS6NDREvre52QAcbSNEd9SIBylDafBVb40cv5qbe0RkZSNZf3TIJElEftBVPxpAEAjSEm79-8QdJ7ZdKjU6BIxgdEZCntiCFa6Dc4ROTXdiY8uxRVmfo5Dgnhj-OdWb5DUlUcTag8ASB1OdSGkI7ZVGqhLytlOYX3yrUZ4U6s">
+<div class="absolute inset-0 bg-tertiary/60 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center px-gutter max-w-container-max mx-auto pt-20">
+<h1 class="font-headline-display text-headline-display text-white mb-6 leading-tight max-w-4xl drop-shadow-md">
+                    Complete Technical &amp; Maintenance Solutions Under One Roof
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mb-10 drop-shadow">
+                    Delivering precision engineering, reliable maintenance, and fast response times for corporate and residential facilities across the region.
+                </p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a class="inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all shadow-sm hover:shadow-md" href="#contact">
+                        Request a Service
+                    </a>
+<a class="inline-flex items-center justify-center bg-transparent border border-white text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-white/10 transition-all" href="#services">
+                        Explore Services
+                    </a>
+</div>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="absolute inset-0 transition-opacity duration-1000 carousel-slide opacity-0 z-0" data-slide="1">
+<img alt="Electrical Panel" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsAcFFKmRAZPZCyYN0q6hPyZzjMrJwkSVmjJ80sJutMag1pwzmyUa7sHuv2AIToIEmGGhDc--5ThGG9xmknO_y1r1DEKXUAcAUy6UKSTVsE0FVN68EGTbS_Y15W-YBPyiMeGFcVi_nqMJxZwTGCVfVWluF04k2rPhdzMa4cOWatN8QPe4Zs5a5iOYH6akqdkMo0OVjZ0kodBddpO-1X7o1OycncFUz6D9GJq8LcmR4WmOHuZZZrGCu0HUs">
+<div class="absolute inset-0 bg-tertiary/60 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center px-gutter max-w-container-max mx-auto pt-20">
+<h1 class="font-headline-display text-headline-display text-white mb-6 leading-tight max-w-4xl drop-shadow-md">
+                    Complete Technical &amp; Maintenance Solutions Under One Roof
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mb-10 drop-shadow">
+                    Delivering precision engineering, reliable maintenance, and fast response times for corporate and residential facilities across the region.
+                </p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a class="inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all shadow-sm hover:shadow-md" href="#contact">
+                        Request a Service
+                    </a>
+<a class="inline-flex items-center justify-center bg-transparent border border-white text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-white/10 transition-all" href="#services">
+                        Explore Services
+                    </a>
+</div>
+</div>
+</div>
+<!-- Slide 3 -->
+<div class="absolute inset-0 transition-opacity duration-1000 carousel-slide opacity-0 z-0" data-slide="2">
+<img alt="Building Maintenance" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsppf6W4X2xpm3mgqB6so1SRp-NOekmBPLULoY4fffKVNN9T3AI5BwjpAlyVdKJKf8JE2snfR4_m0wTXOwlxAgfzJgMw8wVH9Q4G7RnQFPIiAvPu18uTV_N30oVOEh0RaopdLf3jP7NLLsod4WSRA8AAjW0XNTu3D9xmD64igxnFt0Np6OZnaXxDYGbeGt_TQR77qJuD13sXuN4qk5qEv4c78VVEkpEmgGLmBo9TXIzqPlKytkYDuJ90UM">
+<div class="absolute inset-0 bg-tertiary/60 mix-blend-multiply"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-tertiary/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center px-gutter max-w-container-max mx-auto pt-20">
+<h1 class="font-headline-display text-headline-display text-white mb-6 leading-tight max-w-4xl drop-shadow-md">
+                    Complete Technical &amp; Maintenance Solutions Under One Roof
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mb-10 drop-shadow">
+                    Delivering precision engineering, reliable maintenance, and fast response times for corporate and residential facilities across the region.
+                </p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a class="inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all shadow-sm hover:shadow-md" href="#contact">
+                        Request a Service
+                    </a>
+<a class="inline-flex items-center justify-center bg-transparent border border-white text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-white/10 transition-all" href="#services">
+                        Explore Services
+                    </a>
+</div>
+</div>
+</div>
+<!-- Navigation Arrows -->
+<button class="absolute left-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 flex items-center justify-center rounded-full bg-black/20 hover:bg-black/40 text-white transition-colors border border-white/20" onclick="prevSlide()">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 z-20 w-12 h-12 flex items-center justify-center rounded-full bg-black/20 hover:bg-black/40 text-white transition-colors border border-white/20" onclick="nextSlide()">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<!-- Navigation Dots -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-3">
+<button class="w-3 h-3 rounded-full transition-colors carousel-dot bg-white" data-dot="0" onclick="goToSlide(0)"></button>
+<button class="w-3 h-3 rounded-full transition-colors carousel-dot bg-white/50" data-dot="1" onclick="goToSlide(1)"></button>
+<button class="w-3 h-3 rounded-full transition-colors carousel-dot bg-white/50" data-dot="2" onclick="goToSlide(2)"></button>
+</div>
+</div>
+</header>
+<!-- Trust Bar / Stats Section -->
+<section class="bg-surface py-12 border-b border-outline-variant relative z-20 -mt-8 mx-gutter lg:mx-auto max-w-container-max rounded-lg shadow-[0_4px_20px_rgba(4,21,57,0.05)] reveal active">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-8 divide-x divide-outline-variant">
+<div class="text-center px-4">
+<p class="font-headline-lg text-headline-lg text-primary-container mb-1">10+</p>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Years Experience</p>
+</div>
+<div class="text-center px-4">
+<p class="font-headline-lg text-headline-lg text-primary-container mb-1">50+</p>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Happy Customers</p>
+</div>
+<div class="text-center px-4">
+<p class="font-headline-lg text-headline-lg text-primary-container mb-1">70+</p>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Successful Projects</p>
+</div>
+<div class="text-center px-4">
+<p class="font-headline-lg text-headline-lg text-primary-container mb-1">500+</p>
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Completed Tasks</p>
+</div>
+</div>
+</section>
+<!-- The Experts You Can Trust -->
+<section class="py-section-padding bg-background" id="about">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="grid grid-cols-2 gap-4 reveal active">
+<img alt="Technician working on AC unit" class="w-full h-[250px] object-cover rounded-lg border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFmh3iZRmid57_SfGbAtcqHd32Bg9CD3h1V958mmX6qGVcPo2V8G_UkVTCn0PArze7PelTOLLHZXUEWALusuVaAGYpNlhbkAKzUuUFvXMIJlGjwo3ZONafezBs2C4fMBHw7IpOZZt9IQj5GLBDWWlEqTSmWjOfhcq5gFYpDBY0oiVS5M-BnkiuBMHt87KliLZOoyCBoPwik-R_JW2MBAskrQH9IcvozvK3xIn6OU9wpUYDjUslCGCC">
+<img alt="Electrician fixing wires" class="w-full h-[250px] object-cover rounded-lg border border-outline-variant translate-y-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCinrCVTwIvo9DTAJ2IsJcbQOgvGyKcv8cdJdadNGqRNxEmjJJ0Wptzp3C9DJ3IYh3Dm4sCaQ7OTJic7X9bAaDJFJOEZGTf06SJRZlb_oIJc5wmshe6OkYzzSePkInSnCjCp1Py91mpm4dyftMDPjkP570YB1_jCsZsA28beNM6-nm_TBk-_H4lH6bZ8EHqfNxaOdfOSYBmZJGmgvLCjj__94W0y-Eziz8TdGmxNnM3D7XJwTOn9MFJ">
+</div>
+<div class="space-y-6 reveal active" style="transition-delay: 100ms;">
+<h2 class="font-headline-lg text-headline-lg text-primary-container">The <span class="text-primary-container">Technical Experts</span> You Can Trust</h2>
+<p class="font-body-lg text-body-lg text-secondary">
+                        Craftedge Technical Service is a leading provider of technical maintenance and building solutions in the GCC. We specialize in preventive maintenance, complex technical repairs, HVAC systems, electrical solutions, and structural services for residential, commercial, and industrial properties.
+                    </p>
+<div class="bg-surface-container-low p-6 rounded-lg border-l-4 border-primary-container flex items-start gap-4">
+<img alt="Craftedge Logo" class="h-12 w-12 object-contain flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXe_54NjmP2vsRZ6uoe1x3tF_t47610Qv8qDLS8U_45TRuPTmtCfw-BTZf0YN1Y0nfgbThZNrSaVGh4j1-lEFQQC-l01Stww2w9wMAoTO5w5NoXH63hi4Dht_BZWX7IVZB4zsuhFUh_we1iH9iT0Qf6eEqrSU1wi02Et1F6YmAN0DanNKLQkMsq-2uzFB72QGUGUVEJj5qYFOo30X-LgJF7SlGqwq5mmSC1656ckvYKzxAm_mNwi0z3sbIyLJo4EBo1g">
+<div>
+<p class="font-body-md text-body-md text-on-surface italic">"Craftedge is built on trust, driven by quality, and committed to delivering excellence in every technical service we provide."</p>
+</div>
+</div>
+<a class="inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all" href="#services">
+                        Learn More
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialized HVAC & Technical Solutions -->
+<section class="py-section-padding bg-surface-container-lowest border-y border-outline-variant">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-6 reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Heating, Ventilation &amp; Air Conditioning <span class="text-primary-container">Solutions</span></h2>
+<h3 class="font-headline-md text-headline-md text-on-surface">Trusted HVAC Maintenance Experts</h3>
+<p class="font-body-md text-body-md text-secondary">
+                        At Craftedge Technical Services, we provide comprehensive HVAC services, including installation, maintenance, repair, and system optimization for residential, commercial, and industrial properties.
+                    </p>
+<p class="font-body-md text-body-md text-secondary">
+                        Our experienced engineers and technicians ensure your heating, ventilation, and air conditioning systems operate at peak performance, helping reduce energy consumption, improve air quality, and extend equipment lifespan. Whether you need routine maintenance or complex technical repairs, Craftedge delivers reliable solutions tailored to your specific infrastructure requirements.
+                    </p>
+<a class="inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all mt-4" href="#contact">
+                        Contact an Expert
+                    </a>
+</div>
+<div class="relative rounded-lg overflow-hidden border border-outline-variant reveal h-[500px] active" style="transition-delay: 100ms;">
+<img alt="HVAC system installation" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBd-13GBHPGmLZzVuy5pwv6JPPhFLwCF9EdzBhnQh7r85q1Ju15PbZnEZTtS4wPeawgGHTffcApV6KqROTzmmEQ_JDS6jezspeFGW1wDoyNjmX2yb0Ww627fFYHonaPiJUHRBJZfpnN6Fbq4DbsqBHTIsXJtGe7yBA06ir1fUJOctn1w2Wh8gHy84Jfad4q71Ya4bjF2DjRf7fwLeCgmhYaxAYVBPXwOPjDuG33B1bPlEb8WNMS_HX">
+<div class="absolute bottom-6 right-6 bg-surface-container-lowest p-4 rounded-lg shadow-lg border border-outline-variant flex items-center gap-3">
+<div class="bg-primary-container text-white w-12 h-12 flex items-center justify-center rounded-DEFAULT font-headline-md font-bold">
+                            #1
+                        </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Technical Service</p>
+<p class="font-label-sm text-label-sm text-secondary">in the GCC Region</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-padding bg-surface" id="services">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-16 reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">Our Service Verticals</h2>
+<div class="w-16 h-0.5 bg-primary-container mx-auto mb-6"></div>
+<p class="font-body-md text-body-md text-secondary">Comprehensive technical and facility solutions engineered for precision and reliability across Dubai and the GCC.</p>
+</div>
+<div class="space-y-12">
+<div class="reveal active bg-surface-container-low p-8 rounded-2xl border border-outline-variant/30">
+<div class="flex items-center gap-4 mb-8">
+<div class="p-3 rounded-lg bg-secondary-container"><span class="material-symbols-outlined text-primary-container text-3xl">engineering</span></div>
+<h3 class="font-headline-md text-headline-md text-primary-container">Technical &amp; Maintenance</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">hvac</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">AC Services</h4>
+<p class="font-body-md text-secondary mb-6">Expert maintenance, repair, and installation to improve cooling performance and energy efficiency.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">plumbing</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Plumbing Works</h4>
+<p class="font-body-md text-secondary mb-6">Comprehensive plumbing solutions including leak detection, pipe repairs, and fixture installations.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">electrical_services</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Electrical Fittings</h4>
+<p class="font-body-md text-secondary mb-6">Professional electrical maintenance, wiring, and lighting solutions for residential and commercial properties.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">architecture</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Partitions &amp; Ceilings</h4>
+<p class="font-body-md text-secondary mb-6">High-quality gypsum works, false ceilings, and office partition installations with precision finish.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">wallpaper</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Wallpaper Installation</h4>
+<p class="font-body-md text-secondary mb-6">Professional wallpaper application and removal services to enhance your interior aesthetics.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">grid_view</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Tile Works</h4>
+<p class="font-body-md text-secondary mb-6">Expert tile and flooring solutions including installation, repair, and grouting for all surfaces.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<div class="reveal active bg-surface-container p-8 rounded-2xl border border-outline-variant/30" style="transition-delay: 100ms;">
+<div class="flex items-center gap-4 mb-8">
+<div class="p-3 rounded-lg bg-tertiary-fixed"><span class="material-symbols-outlined text-primary-container text-3xl">apartment</span></div>
+<h3 class="font-headline-md text-headline-md text-primary-container">Property &amp; Facility</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">format_paint</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Painting Services</h4>
+<p class="font-body-md text-secondary mb-6">Professional interior and exterior painting works with premium finishes and attention to detail.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">mop</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Deep Cleaning</h4>
+<p class="font-body-md text-secondary mb-6">Comprehensive cleaning solutions for residential and commercial spaces using professional equipment.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">pool</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Pool Maintenance</h4>
+<p class="font-body-md text-secondary mb-6">Regular cleaning, chemical balancing, and equipment maintenance for pristine swimming pools.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">countertops</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Kitchen Fitting</h4>
+<p class="font-body-md text-secondary mb-6">Expert installation and repair of kitchen cabinets, countertops, and appliance fittings.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+<div class="group relative bg-gradient-to-b from-surface-container-low to-white border border-outline-variant p-6 rounded-lg hover:-translate-y-2 hover:shadow-[0_8px_30px_rgba(4,21,57,0.12)] transition-all duration-300 ease-in-out overflow-hidden">
+<div class="absolute top-0 inset-x-0 h-1 bg-[#041539] scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300 ease-in-out"></div>
+<div class="w-14 h-14 rounded-full bg-primary/5 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-3xl text-primary">carpenter</span>
+</div>
+<h4 class="font-headline-md text-xl text-primary-container mb-2">Carpentry Works</h4>
+<p class="font-body-md text-secondary mb-6">Custom wooden works, furniture repair, and professional carpentry solutions for every need.</p>
+<a class="text-primary-container font-label-md inline-flex items-center gap-1 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm text-primary-container transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Work Gallery -->
+<section class="py-section-padding bg-surface-container-lowest border-y border-outline-variant" id="projects">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex justify-between items-end mb-12 reveal active">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary-container">Technical Work <span class="text-primary-container">Gallery</span></h2>
+<p class="font-body-md text-body-md text-secondary mt-2">Showcasing our precision engineering in action.</p>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all" href="#contact">
+                    Contact Us
+                </a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal active">
+<img alt="Electrical maintenance work" class="w-full h-48 object-cover rounded-DEFAULT border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsU-tUj0zY3eJA02S-z4frvk4chx-h-h_1AKFtJECNacXN-UCT0Ko_jnNJC5JoFENBnHFqyLNWwWzJRhfp90zYzxUfdgWOXEPeNMnNNUlHMISO_WzSQfEP5iNtRKNtprEd7HcYFOKxZDQ4JFR5-mHjNu2mQBhfjXhPg2OJbxSyh2V6g7QFjyD0LlDlQpHflUiMK-fbTABviVEURv94NkE1a2dtPjMl7tSbNGVEY9yljh7yNof8zqw9">
+<img alt="HVAC ducting" class="w-full h-48 object-cover rounded-DEFAULT border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfPejTnbLYj-7qwoXLXUyX8GwvWOEGWw3cntNtiKlqpjcZFs3VEiv5hAwm7Q8L9HKX9or-O1qPzp2xFnnwsBnNbc3M_nIlCQNiJUxJfiwlY1yV0la69TdWV7E-dCXgeSkhxuwg3r0xMM4WhmcbBRfHP_UfrGIuNRve3u1b8d_dkPhraKX0w_BJV4WxAiM8rmLLuJOEsprVYuk4ZwocV9q6j7mZnXpcdJf0BLFZ1PtYOuDN6bMdEGs_">
+<img alt="Commercial plumbing installation" class="w-full h-48 object-cover rounded-DEFAULT border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvhT4J7nfnUI_RWFV4h9z5MMyuZfzKE7G-dYGGEmFxI5FxgHe6KWAuvEQZVYtnz6pgbED4bWmlBe_nZamTNrptXGkFiJIPHfqaDaMM-9k3BLSNySYCfuvdmjAIvCXN4EXOCytU0rfpLlVdFf_x9nF3xhdrYcQSoq4VwI-3IBXg-7NG8FgJI_HF7vqynuf3flBg5Ab3Ip-pJ_xPbfCHl8vJWalfz3LxmyNgDCT6QQIZrtGcBAls4BjD">
+<img alt="AC unit repair" class="w-full h-48 object-cover rounded-DEFAULT border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKOZ-B9ZMtT3TvsXSPk77CqECrGS9iVOojNm-2soKDyR3INMyeTPPTb55FvdWP38uDTnDkO0apmVRTkkUwHgk_0IQcXhh_TSLsxz2Hyo7KrAzdMHkcEDbngxSy64_W6-K0oGoMjrCSOU46kHpPinQQEtSK0wx3TBm7xxYa4lGTAtDpYzq19CVPXbRe6J8D1yCADCrmXJUZiuYIad7LZKZJDzTwy2CT1YA2SsoLZJlblV9N2MNTGIqt">
+<img alt="Industrial chiller maintenance" class="w-full h-48 object-cover rounded-DEFAULT border border-outline-variant md:col-span-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHcZ_AG4EqtXa79H0gZB0mwLqLx_OH5LXRP8mD_QdAFhKTE8-WnBgRmRD2vdIsCjj1UYT00IXcpSFf0KwOOV9PjtcM4jjQ3YHLnjxAgEsNlwWyp3p0w1VgQ7tk92Ncu5UazRSa5ep2fEZFQ8XIHNKwJu-Pu0HavdlnD-2j-sRv29hxIwccsKvEyRcpjXmPjyswqqK_Qf5jxnT9czs2e4XYVyHkI3ymsroot8onECBDAsIFA6xocwL6">
+<img alt="Complex electrical panel work" class="w-full h-48 object-cover rounded-DEFAULT border border-outline-variant md:col-span-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtf95aFkvI_tXSM1PEZwVENyBRHxZ8T3YaI-NGitqqBhPDZjjXV0eZTqHOnrzQou8nQYO-TkiwoQLRn2kFLeJ0bKvOw-UhJp4DONhp_kcLgc1uClm_qcDwdCLMtP3BPvrpgSiUL-EHfXgX5uEnWq5oDjs5-5guEzikkWnMiXhhUBq0OmsynRKrTLTHS7FBg73kNp-ZzFY4C02AdsiOBKvwyYz2ZCFPVjbM4k1NJz0fO00T5eHWHvU5">
+</div>
+<div class="mt-8 text-center sm:hidden">
+<a class="inline-flex items-center justify-center bg-primary-container text-white px-8 py-3 rounded-DEFAULT font-label-md text-label-md hover:bg-primary-container/90 transition-all w-full" href="#contact">
+                    Contact Us
+                </a>
+</div>
+</div>
+</section>
+<!-- What Our Clients Say -->
+<section class="py-section-padding bg-primary-fixed/10">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-16 reveal active">
+<h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">What Our <span class="text-primary-container">Clients</span> Say</h2>
+<div class="w-16 h-0.5 bg-primary-container mx-auto mb-6"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal active">
+<!-- Review 1 -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant border-t-4 border-t-primary-container rounded-lg shadow-sm">
+<div class="flex text-[#FFB800] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Excellent AC maintenance service</h4>
+<p class="font-body-md text-body-md text-secondary mb-6">
+                        "Excellent AC maintenance service. The technicians arrived on time and fixed our cooling issue quickly with great professionalism."
+                    </p>
+<p class="font-label-md text-label-md text-primary-container">Jenya Stathakis</p>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant border-t-4 border-t-primary-container rounded-lg shadow-sm">
+<div class="flex text-[#FFB800] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Professional team and affordable pricing</h4>
+<p class="font-body-md text-body-md text-secondary mb-6">
+                        "Professional team and affordable pricing. Highly recommended for annual AC and building maintenance contracts in the region."
+                    </p>
+<p class="font-label-md text-label-md text-primary-container">Gavi Pedro</p>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-lowest p-8 border border-outline-variant border-t-4 border-t-primary-container rounded-lg shadow-sm">
+<div class="flex text-[#FFB800] mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface mb-4">Very responsive and knowledgeable</h4>
+<p class="font-body-md text-body-md text-secondary mb-6">
+                        "Very responsive and knowledgeable technicians. Our corporate office HVAC system is performing perfectly after their comprehensive intervention."
+                    </p>
+<p class="font-label-md text-label-md text-primary-container">Blake Donelly</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-tertiary dark:bg-tertiary-container border-t-0">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter py-section-padding max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<a class="flex items-center gap-2 mb-6" href="#">
+<img alt="Craftedge Logo" class="h-12 w-12 object-contain bg-white rounded border border-outline-variant p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTxj-uBcrzYYzq-99w39H1THVKyCgKDv-0d-16oI3vfUP-UsAKoGVFWPE4ddBpuXynMHDNA8TQhaw7JvblZd53cePQENpXoXgtDO1hTIKgZqH2p9BZFvKQdgfGZFW9i57W9wvr-ZzYFbnKyGWFKS0hKQZUpV0gsWiqddgHcvdQn7oefu5FHKVpP2x8IR96_5jyrTR8af5Cew-X4Ovx020ZHruFuY8o5Vac9vUrLXv1JZw6t-qXSPx-v5HVe2mpnR9IQw">
+<span class="font-headline-md text-headline-md font-bold text-on-tertiary dark:text-on-tertiary-container tracking-tighter">Craftedge</span>
+</a>
+<p class="font-body-md text-body-md text-on-tertiary/80 dark:text-on-tertiary-container/80 max-w-sm mb-6">
+                    Precision engineering and premium maintenance solutions for corporate and residential facilities across the GCC region.
+                </p>
+<p class="font-label-sm text-label-sm text-on-tertiary/60">© 2024 Craftedge Technical Service LLC. All rights reserved.</p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-tertiary mb-4">Quick Links</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#">Home</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#services">Services</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#about">About Us</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-tertiary mb-4">Legal</h4>
+<ul class="space-y-3">
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#">Terms of Service</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#">FAQ</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-tertiary/80 hover:text-white transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+        // Scroll Reveal Logic
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Trigger on load
+
+        // Navbar Scrolled State
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.remove('bg-transparent', 'text-white', 'border-transparent');
+                navbar.classList.add('bg-surface', 'dark:bg-surface-container', 'text-primary-container', 'dark:text-on-primary-fixed-variant', 'border-outline-variant', 'shadow-sm');
+                
+                // Update nav text colors when scrolled
+                document.querySelectorAll('.nav-text').forEach(el => {
+                    el.classList.remove('text-inherit');
+                });
+            } else {
+                navbar.classList.add('bg-transparent', 'text-white', 'border-transparent');
+                navbar.classList.remove('bg-surface', 'dark:bg-surface-container', 'text-primary-container', 'dark:text-on-primary-fixed-variant', 'border-outline-variant', 'shadow-sm');
+                
+                // Reset nav text colors when transparent
+                document.querySelectorAll('.nav-text').forEach(el => {
+                    el.classList.add('text-inherit');
+                });
+            }
+        });
+
+        // Carousel Logic
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        const totalSlides = slides.length;
+        let slideInterval;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                if (i === index) {
+                    slide.classList.remove('opacity-0', 'z-0');
+                    slide.classList.add('opacity-100', 'z-10');
+                } else {
+                    slide.classList.remove('opacity-100', 'z-10');
+                    slide.classList.add('opacity-0', 'z-0');
+                }
+            });
+            dots.forEach((dot, i) => {
+                if (i === index) {
+                    dot.classList.add('bg-white');
+                    dot.classList.remove('bg-white/50');
+                } else {
+                    dot.classList.remove('bg-white');
+                    dot.classList.add('bg-white/50');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            showSlide(currentSlide);
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            showSlide(currentSlide);
+            resetInterval();
+        }
+
+        function startInterval() {
+            slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        function resetInterval() {
+            clearInterval(slideInterval);
+            startInterval();
+        }
+
+        // Start carousel
+        startInterval();
+    </script>
+
+
+</body></html>
