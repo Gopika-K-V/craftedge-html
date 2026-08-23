@@ -1150,7 +1150,8 @@ h3 {
     .mobile-cta__action span[aria-hidden="true"] { font-size: 18px }
     .mobile-cta__action > span:not([aria-hidden="true"]) { display: none }
     .mobile-cta__action .whatsapp-icon,
-    .mobile-cta__action .phone-icon { flex-basis: 18px; width: 18px; height: 18px }
+    .mobile-cta__action .phone-icon,
+    .mobile-cta__action .email-icon { flex-basis: 18px; width: 18px; height: 18px }
     .mobile-cta__action:hover,
     .mobile-cta__action:focus-visible { background: rgba(255, 255, 255, .12); transform: translateY(-1px) }
     .mobile-cta__whatsapp { background: #20c96b; box-shadow: 0 5px 13px rgba(32, 201, 107, .24); animation: whatsapp-pulse-mobile 2s ease-out infinite }
